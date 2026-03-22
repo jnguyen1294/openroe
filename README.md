@@ -1,5 +1,7 @@
 # openroe
 
+![openroe](roe.png)
+
 A framework-agnostic Go SDK for defining and enforcing agent communication policies via a YAML
 Rules of Engagement (ROE) document. Use it to gate agent-to-agent message delivery without
 depending on any specific database, HTTP framework, or messaging system.
